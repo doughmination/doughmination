@@ -11,7 +11,7 @@ Developer, open-source enthusiast, and builder of small tools, APIs, and communi
 # About Me
 
 > [!IMPORTANT]
-> I have migrated to my own git forge, and only use GitHub for stuff like [is-a.dev](https://github.com/is-a-dev).
+> I have migrated to a self-hosted instance of Forgejo, and only use GitHub for stuff like [is-a.dev](https://github.com/is-a-dev).
 > 
 > You can find my repos [here](https://git.ar1.sh/c) and my archived data [here](https://git.ar1.sh/doughmination)
 
